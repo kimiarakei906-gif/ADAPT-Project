@@ -85,6 +85,7 @@ The simulation uses the following assumed bias rates for each delegation level:
 | 4 | 0.60 |
 
 These rates are simulation assumptions, not empirically observed bias rates. They represent an assumed increase in exposure to biased decisions as the level of delegation increases.
+The bias rates assigned to the four delegation levels are hypothetical simulation parameters defined for this study. They are not directly estimated from the ABxLab dataset or observed purchasing behavior.
 
 ## 6. Main Results
 
