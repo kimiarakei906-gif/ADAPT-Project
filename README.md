@@ -1,8 +1,8 @@
-# ADAPT-C: Adaptive Delegation Framework for AI Agents in Online Shopping
+# ADAPT: Adaptive Delegation Framework for AI Agents in Online Shopping
 
 ## 1. Project Overview
 
-ADAPT-C (Adaptive Delegation for Purchase Tasks with Calibration) is a research framework designed to determine the appropriate level of decision-making delegation to AI agents in online shopping.
+ADAPT (Adaptive Delegation for Purchase Tasks with Calibration) is a research framework designed to determine the appropriate level of decision-making delegation to AI agents in online shopping.
 
 The framework considers four main components:
 
@@ -26,7 +26,7 @@ ADAPT-C-Project/
 
 ## 3. Methodology
 
-The ADAPT-C delegation score is calculated using the following formula:
+The ADAPT delegation score is calculated using the following formula:
 
 ```text
 L = w1(1-S) + w2θ + w3(1-R) + w4P
