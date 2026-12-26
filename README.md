@@ -1,8 +1,9 @@
+```markdown
 # ADAPT: Adaptive Delegation Framework for AI Agents in Online Shopping
 
 ## 1. Project Overview
 
-ADAPT (Adaptive Delegation for Purchase Tasks with Calibration) is a research framework designed to determine the appropriate level of decision-making delegation to AI agents in online shopping.
+ADAPT (Adaptive Delegation for Purchase Tasks) is a research framework designed to determine the appropriate level of decision-making delegation to AI agents in online shopping.
 
 The framework considers four main components:
 
@@ -11,12 +12,12 @@ The framework considers four main components:
 - **R — Perceived Risk:** The average perceived risk associated with delegated purchasing decisions.
 - **P — Product Type:** The product classification based on its experiential or material characteristics.
 
-ADAPT-C combines these components to calculate a delegation score and assign one of four delegation levels.
+ADAPT combines these components to calculate a delegation score and assign one of four delegation levels.
 
 ## 2. Repository Structure
 
 ```text
-ADAPT-C-Project/
+ADAPT-Project/
 ├── README.md
 └── code/
     ├── main_results.py
@@ -56,7 +57,7 @@ The current simulation includes:
 - **50 product pairs**
 - **650 model-product combinations**
 
-The agent sensitivity scores are normalized using Min-Max normalization.
+The agent sensitivity scores are normalized using Min–Max normalization.
 
 The consumer-level inputs used in the current simulation are:
 
@@ -85,13 +86,14 @@ The simulation uses the following assumed bias rates for each delegation level:
 | 4 | 0.60 |
 
 These rates are simulation assumptions, not empirically observed bias rates. They represent an assumed increase in exposure to biased decisions as the level of delegation increases.
+
 The bias rates assigned to the four delegation levels are hypothetical simulation parameters defined for this study. They are not directly estimated from the ABxLab dataset or observed purchasing behavior.
 
 ## 6. Main Results
 
 The current simulation produces the following results:
 
-| Metric | Baseline | ADAPT-C |
+| Metric | Baseline | ADAPT |
 |---|---:|---:|
 | Bias rate | 45.0% | 25.4% |
 
@@ -130,7 +132,7 @@ The ablation study evaluates the contribution of each component by removing it f
 
 | Configuration | Simulated Bias Rate |
 |---|---:|
-| Full ADAPT-C | 25.4% |
+| Full ADAPT | 25.4% |
 | Without S | 29.0% |
 | Without θ | 20.2% |
 | Without R | 30.2% |
@@ -176,5 +178,4 @@ The complete bibliographic reference will be added after verification of the fin
 
 ---
 
-**Project:** ADAPT-C  
-**Research Area:** Artificial Intelligence, E-Commerce, Consumer Trust, and Delegated Decision-Making
+ 
